@@ -1,0 +1,7 @@
+Package: zest-linux-lab
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Maintainer: Zest Tech Services
+Description: Linux Learning App

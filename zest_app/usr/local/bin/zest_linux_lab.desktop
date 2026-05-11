@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Zest Linux Lab
+Comment=Linux Learning Application
+Exec=/mnt/e/yml/zest_linux_lab/build/linux/x64/release/bundle/zest_linux_lab
+Icon=/full/path/to/icon.png
+Terminal=false
+Type=Application
+Categories=Education;
